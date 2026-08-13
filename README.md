@@ -1,2 +1,2 @@
-# AlvarezHazemSO26B
+# HazemAlvarez
 Repositorio para la UA de SO26B de evidencias del periodo.
